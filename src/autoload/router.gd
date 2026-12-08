@@ -11,9 +11,16 @@ const SCREENS := {
 	"new_game": "res://src/scenes/new_game.tscn",
 	"settings": "res://src/scenes/settings_screen.tscn",
 	"city": "res://src/scenes/city.tscn",
+	"phone": "res://src/scenes/phone.tscn",
+	"shift": "res://src/scenes/shift.tscn",
+	"ending": "res://src/scenes/ending.tscn",
+	"duel": "res://src/scenes/modes/duel.tscn",
+	"case": "res://src/scenes/modes/case.tscn",
+	"clash": "res://src/scenes/modes/clash.tscn",
+	"brawl": "res://src/scenes/modes/brawl.tscn",
+	"run": "res://src/scenes/modes/run.tscn",
 	"lab": "res://src/scenes/dev/layout_lab.tscn",
-	"discussion_lab": "res://src/scenes/dev/discussion_lab.tscn",
-	"battle_lab": "res://src/scenes/dev/battle_lab.tscn",
+	"mode_lab": "res://src/scenes/dev/mode_lab.tscn",
 }
 
 var current_key := ""

@@ -21,6 +21,7 @@ Settings="*res://src/autoload/settings.gd"
 GameState="*res://src/autoload/game_state.gd"
 SaveManager="*res://src/autoload/save_manager.gd"
 Router="*res://src/autoload/router.gd"
+Story="*res://src/autoload/story.gd"
 
 [display]
 

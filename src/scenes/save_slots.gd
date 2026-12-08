@@ -63,6 +63,7 @@ func _on_slot(slot: int) -> void:
 	var status: int = SaveManager.read_slot(slot)["status"]
 	if _mode == "load":
 		if SaveManager.load_from(slot):
+			Story.last_location = ""
 			Router.go("city", {}, false, true)
 		else:
 			toast("That save couldn't be read.", Toast.Kind.ERROR)

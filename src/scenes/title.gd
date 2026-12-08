@@ -32,7 +32,7 @@ func build() -> void:
 	menu.add_child(UI.button("Settings", func() -> void: Router.go("settings"),
 		ActionButton.Variant.SECONDARY, Tokens.TAP_MIN + Tokens.SPACE_2))
 	if OS.is_debug_build():
-		menu.add_child(UI.button("Layout lab (dev)", func() -> void: Router.go("lab"),
+		menu.add_child(UI.button("Mode lab (dev)", func() -> void: Router.go("mode_lab"),
 			ActionButton.Variant.SECONDARY, Tokens.TAP_MIN))
 
 	# Keyboard / controller users start on the main action.
@@ -45,6 +45,7 @@ func build() -> void:
 func _on_continue() -> void:
 	var slot := SaveManager.latest_slot()
 	if slot >= 0 and SaveManager.load_from(slot):
+		Story.last_location = ""
 		Router.go("city", {}, false, true)
 	else:
 		toast("That save couldn't be read.", Toast.Kind.ERROR)

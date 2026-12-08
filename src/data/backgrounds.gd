@@ -9,6 +9,8 @@ const ALL := {
 		"district": "maple_row",
 		"lean": ["charm", "poise"],
 		"cash": 200,
+		"talents": ["people_person", "calm_under_fire"],
+		"home": "home",
 	},
 	"fresh_graduate": {
 		"name": "Fresh Graduate",
@@ -16,6 +18,8 @@ const ALL := {
 		"district": "campus_hill",
 		"lean": ["skill", "wits"],
 		"cash": 120,
+		"talents": ["spreadsheet_pro", "quick_learner"],
+		"home": "shared_flats",
 	},
 	"night_shift_hustler": {
 		"name": "Night-Shift Hustler",
@@ -23,6 +27,8 @@ const ALL := {
 		"district": "old_market",
 		"lean": ["grit", "wits"],
 		"cash": 350,
+		"talents": ["hustle", "night_owl"],
+		"home": "lofts",
 	},
 }
 

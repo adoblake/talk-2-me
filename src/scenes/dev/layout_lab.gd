@@ -19,7 +19,7 @@ func build() -> void:
 	grid.add_theme_constant_override("h_separation", Tokens.SPACE_3)
 	grid.add_theme_constant_override("v_separation", Tokens.SPACE_3)
 	column.add_child(grid)
-	for entry: Array in [["City", "city"], ["Discussion", "discussion_lab"], ["Battle", "battle_lab"]]:
+	for entry: Array in [["City", "city"], ["Mode lab", "mode_lab"], ["Phone", "phone"]]:
 		var b := UI.button(entry[0], func() -> void: Router.go(entry[1]))
 		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		grid.add_child(b)

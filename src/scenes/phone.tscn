@@ -1,8 +1,8 @@
 [gd_scene load_steps=2 format=3]
 
-[ext_resource type="Script" path="res://src/scenes/dev/battle_lab.gd" id="1_script"]
+[ext_resource type="Script" path="res://src/scenes/phone.gd" id="1_script"]
 
-[node name="BattleLab" type="Control"]
+[node name="Phone" type="Control"]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
